@@ -30,7 +30,7 @@
     "@types/node": "^22.5.4",
     "commander": "^14.0.0",
     "dedent": "^1.5.3",
-    "diff": "^7.0.0",
+    "diff": "^8.0.3",
     "immer": "^10.1.1",
     "tmp-promise": "^3.0.3",
     "typescript": "^5.8.3",
